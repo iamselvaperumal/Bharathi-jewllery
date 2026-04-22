@@ -21,7 +21,7 @@ export default function Navbar() {
     setCollOpen(false);
   }, [location]);
 
-  const isDark = !scrolled && isHome;
+  const isDark = !scrolled;
 
   return (
     <>

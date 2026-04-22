@@ -109,38 +109,7 @@ export function BestSellersPage() {
           timeless choices.
         </p>
 
-        {/* GIF strip */}
-        <div
-          style={{
-            display: "flex",
-            gap: 12,
-            justifyContent: "center",
-            marginTop: "3rem",
-            flexWrap: "wrap",
-            position: "relative",
-          }}
-        >
-          {[
-            "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=300&q=80",
-            "https://media.giphy.com/media/3oEdva9BUHPHz2yEAA/giphy.gif",
-          ].map((src, i) => (
-            <div
-              key={i}
-              style={{
-                width: 100,
-                height: 120,
-                overflow: "hidden",
-                border: "1px solid rgba(201,168,76,0.25)",
-              }}
-            >
-              <img
-                src={src}
-                alt=""
-                style={{ width: "100%", height: "100%", objectFit: "cover" }}
-              />
-            </div>
-          ))}
-        </div>
+
       </section>
 
       <Marquee
@@ -368,28 +337,7 @@ export function ProductDetailPage() {
                     {product.badge}
                   </div>
                 )}
-                {/* GIF sparkle overlay on hover */}
-                <div
-                  style={{
-                    position: "absolute",
-                    bottom: 0,
-                    right: 0,
-                    width: 80,
-                    height: 80,
-                    overflow: "hidden",
-                    opacity: 0.4,
-                  }}
-                >
-                  <img
-                    src="https://media.giphy.com/media/xUPGcguWZHRC2HyBRS/giphy.gif"
-                    alt=""
-                    style={{
-                      width: "100%",
-                      height: "100%",
-                      objectFit: "cover",
-                    }}
-                  />
-                </div>
+
               </div>
               <div style={{ display: "flex", gap: 8 }}>
                 {images.map((img, i) => (

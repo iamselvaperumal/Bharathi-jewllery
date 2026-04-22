@@ -222,33 +222,7 @@ function Hero() {
           </div>
         </div>
 
-        {/* FLOATING GIF INSET */}
-        <div
-          style={{
-            position: "absolute",
-            right: "2.5rem",
-            bottom: "-60px",
-            width: 160,
-            height: 200,
-            border: "1px solid rgba(201,168,76,0.4)",
-            overflow: "hidden",
-            display: "none",
-          }}
-          className="hero-gif-inset"
-        >
-          <img
-            src="https://media.giphy.com/media/3oEdva9BUHPHz2yEAA/giphy.gif"
-            alt="sparkle"
-            style={{ width: "100%", height: "100%", objectFit: "cover" }}
-          />
-          <div
-            style={{
-              position: "absolute",
-              inset: 0,
-              background: "rgba(201,168,76,0.08)",
-            }}
-          />
-        </div>
+
       </div>
 
       {/* SCROLL INDICATOR */}

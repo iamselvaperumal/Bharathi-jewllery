@@ -266,7 +266,7 @@ export function Footer() {
       style={{
         background: "var(--text-heading)",
         padding: "5.5rem 2.5rem 2.5rem",
-        color: "var(--muted)",
+        color: "#FFF",
       }}
     >
       <div style={{ maxWidth: 1320, margin: "0 auto" }}>
@@ -286,7 +286,7 @@ export function Footer() {
                   fontSize: 26,
                   fontWeight: 300,
                   letterSpacing: 7,
-                  color: "var(--primary-accent)",
+                  color: "#FFF",
                   textTransform: "uppercase",
                 }}
               >
@@ -296,7 +296,7 @@ export function Footer() {
                 style={{
                   fontSize: 8,
                   letterSpacing: 4,
-                  color: "var(--primary-accent)",
+                  color: "#FFF",
                   textTransform: "uppercase",
                   marginTop: 4,
                   fontFamily: "var(--sans)",
@@ -309,7 +309,7 @@ export function Footer() {
               style={{
                 fontSize: 13,
                 lineHeight: 2.1,
-                color: "var(--muted)",
+                color: "#FFF",
                 fontFamily: "var(--sans)",
                 fontWeight: 300,
                 maxWidth: 260,
@@ -349,7 +349,7 @@ export function Footer() {
                       fontSize: 9,
                       fontWeight: 700,
                       letterSpacing: 1,
-                      color: "var(--subtle)",
+                      color: "#FFF",
                       fontFamily: "var(--sans)",
                     }}
                   >
@@ -366,7 +366,7 @@ export function Footer() {
                 fontSize: 10,
                 letterSpacing: 4,
                 textTransform: "uppercase",
-                color: "var(--primary-accent)",
+                color: "#FFF",
                 marginBottom: "1.5rem",
                 fontFamily: "var(--sans)",
                 fontWeight: 500,
@@ -415,7 +415,7 @@ export function Footer() {
                   fontSize: 10,
                   letterSpacing: 4,
                   textTransform: "uppercase",
-                  color: "var(--primary-accent)",
+                  color: "#FFF",
                   marginBottom: "1.5rem",
                   fontFamily: "var(--sans)",
                   fontWeight: 500,
@@ -439,7 +439,7 @@ export function Footer() {
                 fontSize: 10,
                 letterSpacing: 4,
                 textTransform: "uppercase",
-                color: "var(--primary-accent)",
+                color: "#FFF",
                 marginBottom: "1.5rem",
                 fontFamily: "var(--sans)",
                 fontWeight: 500,
@@ -451,7 +451,7 @@ export function Footer() {
               style={{
                 fontSize: 12,
                 lineHeight: 2,
-                color: "var(--muted)",
+                color: "#FFF",
                 marginBottom: "1.2rem",
                 fontFamily: "var(--sans)",
                 fontWeight: 300,
@@ -504,7 +504,7 @@ export function Footer() {
           <p
             style={{
               fontSize: 11,
-              color: "rgba(107,91,62,0.5)",
+              color: "#FFF",
               letterSpacing: 1,
               fontFamily: "var(--sans)",
             }}
@@ -529,7 +529,7 @@ function FooterLink({ label, small }) {
     <span
       style={{
         fontSize: small ? 11 : 13,
-        color: "var(--muted)",
+        color: "#FFF",
         cursor: "pointer",
         fontFamily: "var(--sans)",
         fontWeight: 300,
@@ -537,7 +537,7 @@ function FooterLink({ label, small }) {
         transition: "color 0.3s",
       }}
       onMouseEnter={(e) => (e.currentTarget.style.color = "var(--gold)")}
-      onMouseLeave={(e) => (e.currentTarget.style.color = "var(--muted)")}
+      onMouseLeave={(e) => (e.currentTarget.style.color = "#FFF")}
     >
       {label}
     </span>
