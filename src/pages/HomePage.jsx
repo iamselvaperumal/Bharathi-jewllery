@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import couplesImage from "..//assets/couples.png";
-import giftImage from "..//assets/gift.jpeg";
-import heroVideo from "..//assets/hero-video.mp4";
-import soloImage from "..//assets/solo-image.png";
+const couplesImage = "/media/couples.png";
+const giftImage = "/media/gift.jpeg";
+const heroVideo = "/media/hero-video.mp4";
+const soloImage = "/media/solo-image.png";
 import {
   GoldDivider,
   Marquee,
@@ -85,10 +85,12 @@ function Hero() {
     >
       {/* VIDEO-STYLE BG IMAGE */}
       <video
-        src={heroVideo}
         autoPlay
         muted
         loop
+        playsInline
+        preload="metadata"
+        poster="/media/couples.png"
         style={{
           position: "absolute",
           inset: 0,
@@ -99,8 +101,10 @@ function Hero() {
           transform: "scale(1.04)",
           animation: "heroZoom 20s ease-in-out infinite alternate",
         }}
-        onLoad={() => setLoaded(true)}
-      ></video>
+        onCanPlay={() => setLoaded(true)}
+      >
+        <source src={heroVideo} type="video/mp4" />
+      </video>
       <style>{`@keyframes heroZoom { from { transform: scale(1.04); } to { transform: scale(1.0); } }`}</style>
 
       {/* GRADIENT LAYERS */}

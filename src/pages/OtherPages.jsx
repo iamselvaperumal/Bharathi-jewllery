@@ -3,11 +3,11 @@
 // ═══════════════════════════════════════════════
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import stoneGradingImage from "..//assets/stone.png";
-import chainImage from "../assets/chain.png";
-import diamondImage from "../assets/diamond.png";
-import finalPolishImage from "../assets/final-polish.png";
-import goldsmithingImage from "../assets/goldsmithing.jpg";
+const stoneGradingImage = "/media/stone.png";
+const chainImage = "/media/chain.png";
+const diamondImage = "/media/diamond.png";
+const finalPolishImage = "/media/final-polish.png";
+const goldsmithingImage = "/media/goldsmithing.jpg";
 import {
   GoldDivider,
   Marquee,

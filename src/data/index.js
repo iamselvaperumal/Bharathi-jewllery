@@ -1,27 +1,28 @@
-import braceletImg from "../assets/bracelet.png";
-import earingImg from "../assets/earing.png";
-import necklaceImg from "../assets/necklace.png";
-import ringImg from "../assets/ring.png";
+// All images served from public/media/ — no bundling, direct CDN delivery
+const braceletImg = "/media/bracelet.png";
+const earingImg = "/media/earing.png";
+const necklaceImg = "/media/necklace.png";
+const ringImg = "/media/ring.png";
 
 // Rings collection product images
-import ring1 from "../assets/rings/image1.webp";
-import ring2 from "../assets/rings/image2.webp";
-import ring3 from "../assets/rings/image3.webp";
+const ring1 = "/media/rings/image1.webp";
+const ring2 = "/media/rings/image2.webp";
+const ring3 = "/media/rings/image3.webp";
 
 // Bracelets collection product images
-import bracelet1 from "../assets/braclets/image1.webp";
-import bracelet2 from "../assets/braclets/image2.webp";
-import bracelet3 from "../assets/braclets/image3.webp";
+const bracelet1 = "/media/braclets/image1.webp";
+const bracelet2 = "/media/braclets/image2.webp";
+const bracelet3 = "/media/braclets/image3.webp";
 
 // Chains/Necklaces collection product images
-import chain1 from "../assets/chains/image1.webp";
-import chain2 from "../assets/chains/image2.webp";
-import chain3 from "../assets/chains/image3.webp";
+const chain1 = "/media/chains/image1.webp";
+const chain2 = "/media/chains/image2.webp";
+const chain3 = "/media/chains/image3.webp";
 
 // Earrings collection product images
-import earing1 from "../assets/earings/image1.webp";
-import earing2 from "../assets/earings/image2.webp";
-import earing3 from "../assets/earings/image3.webp";
+const earing1 = "/media/earings/image1.webp";
+const earing2 = "/media/earings/image2.webp";
+const earing3 = "/media/earings/image3.webp";
 
 export const COLLECTIONS = [
   {
@@ -43,7 +44,7 @@ export const COLLECTIONS = [
     tagline: "A circle with no beginning and no end",
     hero: ringImg,
     thumb: ringImg,
-    gif: "https://media.giphy.com/media/3oEdva9BUHPHz2yEAA/giphy.gif",
+
     color: "#7A5C10",
     count: 62,
     description:
@@ -56,7 +57,7 @@ export const COLLECTIONS = [
     tagline: "Frame your face, define your story",
     hero: earingImg,
     thumb: earingImg,
-    gif: "https://media.giphy.com/media/xUPGcguWZHRC2HyBRS/giphy.gif",
+
     color: "#9A7820",
     count: 37,
     description:
@@ -69,7 +70,7 @@ export const COLLECTIONS = [
     tagline: "Every movement, a moment of beauty",
     hero: braceletImg,
     thumb: braceletImg,
-    gif: "https://media.giphy.com/media/l0HlNQ03J5JxX6lva/giphy.gif",
+
     color: "#85600E",
     count: 29,
     description:
