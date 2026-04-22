@@ -287,7 +287,7 @@ export function ProductDetailPage() {
                     to={p}
                     style={{
                       fontSize: 11,
-                      color: "var(--gold)",
+                      color: "#1a1714",
                       textDecoration: "none",
                       fontFamily: "var(--sans)",
                       letterSpacing: 2,
@@ -310,7 +310,7 @@ export function ProductDetailPage() {
                   </span>
                 )}
                 {i < 2 && (
-                  <span style={{ color: "var(--gold)", opacity: 0.5 }}>›</span>
+                  <span style={{ color: "#1a1714", opacity: 0.5 }}>›</span>
                 )}
               </span>
             ))}
@@ -427,7 +427,7 @@ export function ProductDetailPage() {
                 style={{
                   fontSize: 9,
                   letterSpacing: 3.5,
-                  color: "var(--gold)",
+                  color: "#1a1714",
                   textTransform: "uppercase",
                   fontFamily: "var(--sans)",
                   display: "block",
@@ -470,7 +470,7 @@ export function ProductDetailPage() {
                 <span
                   style={{
                     fontSize: 12,
-                    color: "var(--gold)",
+                    color: "#1a1714",
                     fontFamily: "var(--sans)",
                   }}
                 >
@@ -482,7 +482,7 @@ export function ProductDetailPage() {
                   fontFamily: "var(--serif)",
                   fontSize: 40,
                   fontWeight: 300,
-                  color: "var(--gold)",
+                  color: "#1a1714",
                   marginBottom: "1.8rem",
                 }}
               >
@@ -575,7 +575,7 @@ export function ProductDetailPage() {
                       border: "none",
                       cursor: "pointer",
                       fontSize: 20,
-                      color: "var(--gold)",
+                      color: "#1a1714",
                     }}
                   >
                     −
@@ -600,7 +600,7 @@ export function ProductDetailPage() {
                       border: "none",
                       cursor: "pointer",
                       fontSize: 20,
-                      color: "var(--gold)",
+                      color: "#1a1714",
                     }}
                   >
                     +
@@ -877,7 +877,7 @@ export function AboutPage() {
               style={{
                 fontSize: 10,
                 letterSpacing: 5,
-                color: "var(--gold)",
+                color: "#1a1714",
                 textTransform: "uppercase",
                 display: "block",
                 marginBottom: 18,
@@ -1180,7 +1180,7 @@ export function AboutPage() {
                   <span
                     style={{
                       fontFamily: "var(--serif)",
-                      color: "var(--gold)",
+                      color: "#1a1714",
                       fontSize: 13,
                     }}
                   >
@@ -1373,7 +1373,7 @@ export function ContactPage() {
                   style={{
                     fontSize: 9,
                     letterSpacing: 3,
-                    color: "var(--gold)",
+                    color: "#1a1714",
                     textTransform: "uppercase",
                     fontFamily: "var(--sans)",
                     fontWeight: 500,
@@ -1456,7 +1456,7 @@ export function ContactPage() {
             style={{
               fontSize: 10,
               letterSpacing: 5,
-              color: "var(--gold)",
+              color: "#1a1714",
               textTransform: "uppercase",
               display: "block",
               marginBottom: 18,
@@ -1491,7 +1491,7 @@ export function ContactPage() {
                   fontFamily: "var(--serif)",
                   fontSize: 56,
                   fontWeight: 300,
-                  color: "var(--gold)",
+                  color: "#1a1714",
                   marginBottom: "1rem",
                 }}
               >

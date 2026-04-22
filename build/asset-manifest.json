@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/static/css/main.d6094038.css",
+    "main.js": "/static/js/main.4b79adfd.js",
+    "static/media/hero-video.mp4": "/static/media/hero-video.56103a830d290c3e0102.mp4",
+    "static/media/bracelet.png": "/static/media/bracelet.89f26fe1555380c87f90.png",
+    "static/media/diamond.png": "/static/media/diamond.fcbe9cc6306544b82f45.png",
+    "static/media/earing.png": "/static/media/earing.b330021568a3af9587f1.png",
+    "static/media/necklace.png": "/static/media/necklace.0c40e56b5d31bac9fc2d.png",
+    "static/media/final-polish.png": "/static/media/final-polish.1fe92b3dd4e4b829de67.png",
+    "static/media/ring.png": "/static/media/ring.8e6660fe994b476a08e1.png",
+    "static/media/chain.png": "/static/media/chain.49a094b16b4a9d2ecef5.png",
+    "static/media/goldsmithing.jpg": "/static/media/goldsmithing.e735c58f56285a918291.jpg",
+    "static/media/stone.png": "/static/media/stone.ab6e7701b030f5be395f.png",
+    "static/media/solo-image.png": "/static/media/solo-image.554be6ef2b3c6b991a83.png",
+    "static/media/couples.png": "/static/media/couples.4bb6a5a6c03888477b0a.png",
+    "static/media/gift.jpeg": "/static/media/gift.7da5d242775487927781.jpeg",
+    "static/media/image1.webp": "/static/media/image1.2c4c58e34fdc466914cd.webp",
+    "static/media/image2.webp": "/static/media/image2.84554a0c6a9d4fccf802.webp",
+    "static/media/image3.webp": "/static/media/image3.32e892862262315ebe67.webp",
+    "index.html": "/index.html",
+    "main.d6094038.css.map": "/static/css/main.d6094038.css.map",
+    "main.4b79adfd.js.map": "/static/js/main.4b79adfd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d6094038.css",
+    "static/js/main.4b79adfd.js"
+  ]
+}

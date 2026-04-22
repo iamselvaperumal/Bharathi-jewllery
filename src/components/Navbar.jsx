@@ -72,7 +72,7 @@ export default function Navbar() {
               style={{
                 fontSize: 8,
                 letterSpacing: 5,
-                color: "var(--primary-accent)",
+                color: isDark ? "var(--primary-accent)" : "#1a1714",
                 textTransform: "uppercase",
                 marginTop: 3,
                 fontFamily: "var(--sans)",
@@ -200,7 +200,7 @@ export default function Navbar() {
                         <div
                           style={{
                             fontSize: 10,
-                            color: "var(--primary-accent)",
+                            color: "#1a1714",
                             letterSpacing: 1.5,
                           }}
                         >

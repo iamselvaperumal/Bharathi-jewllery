@@ -188,7 +188,7 @@ export function ProductCard({ product, delay = 0, visible = true }) {
           style={{
             fontSize: 9,
             letterSpacing: 3,
-            color: "var(--primary-accent)",
+            color: "#1a1714",
             textTransform: "uppercase",
             fontFamily: "var(--sans)",
             marginBottom: 6,

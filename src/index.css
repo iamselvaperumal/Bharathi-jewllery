@@ -4,8 +4,8 @@
 :root {
   --primary-accent: #f3e5ab;
   --secondary-accent: #c5b358;
-  --text-heading: #1c1c1c;
-  --text-body: #4a4a4a;
+  --text-heading: #1a1714;
+  --text-body: #1a1714;
   --bg-white: #ffffff;
   --gold: #f3e5ab;
   --gold-light: #f8f0cc;
@@ -201,13 +201,13 @@ body:has(button:hover) .cursor-ring {
 }
 .btn-outline-gold {
   background: transparent;
-  color: var(--primary-accent);
+  color: #1a1714;
   border: 1px solid var(--primary-accent);
   padding: 14px 36px;
 }
 .btn-outline-gold:hover {
   background: var(--primary-accent);
-  color: var(--text-heading);
+  color: #1a1714;
   transform: translateY(-2px);
 }
 .btn-ghost-white {
