@@ -175,10 +175,10 @@ function Hero() {
               transition: "all 1.1s var(--ease-luxury) 0.4s",
             }}
           >
-            Timeless
+            Quiet
             <br />
             <em style={{ fontStyle: "italic", color: "var(--gold-light)" }}>
-              Elegance
+              Luxury
             </em>
           </h1>
 

@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { COLLECTIONS } from "../data";
 
 // ── GOLD DIVIDER ──
-export function GoldDivider({ color = "var(--gold)", style = {} }) {
+export function GoldDivider({ color = "var(--primary-accent)", style = {} }) {
   return (
     <div className="gold-divider" style={style}>
       <svg width="14" height="14" viewBox="0 0 14 14" fill={color}>
@@ -23,7 +23,9 @@ export function Stars({ count = 5, size = 13 }) {
           width={size}
           height={size}
           viewBox="0 0 14 14"
-          fill={i < count ? "var(--gold)" : "rgba(201,168,76,0.2)"}
+          fill={
+            i < count ? "var(--primary-accent)" : "rgba(243, 229, 171, 0.2)"
+          }
         >
           <path d="M7 0L8.5 5.5L14 7L8.5 8.5L7 14L5.5 8.5L0 7L5.5 5.5Z" />
         </svg>
@@ -93,7 +95,7 @@ export function Marquee({ items, dark = true }) {
   return (
     <div
       style={{
-        background: dark ? "var(--espresso)" : "var(--champagne)",
+        background: dark ? "var(--text-heading)" : "var(--primary-accent)",
         padding: "13px 0",
         overflow: "hidden",
         whiteSpace: "nowrap",
@@ -116,7 +118,7 @@ export function Marquee({ items, dark = true }) {
               fontWeight: 300,
               color:
                 t === "·"
-                  ? "var(--gold)"
+                  ? "var(--primary-accent)"
                   : dark
                     ? "rgba(255,255,255,0.5)"
                     : "var(--muted)",
@@ -158,8 +160,8 @@ export function ProductCard({ product, delay = 0, visible = true }) {
               position: "absolute",
               top: 14,
               left: 14,
-              background: "var(--gold)",
-              color: "#FFF",
+              background: "var(--primary-accent)",
+              color: "var(--text-heading)",
               fontSize: 9,
               letterSpacing: 2.5,
               textTransform: "uppercase",
@@ -175,7 +177,7 @@ export function ProductCard({ product, delay = 0, visible = true }) {
           style={{
             position: "absolute",
             inset: 0,
-            background: "rgba(201,168,76,0.04)",
+            background: "rgba(243, 229, 171, 0.04)",
             opacity: hovered ? 1 : 0,
             transition: "opacity 0.4s",
           }}
@@ -186,7 +188,7 @@ export function ProductCard({ product, delay = 0, visible = true }) {
           style={{
             fontSize: 9,
             letterSpacing: 3,
-            color: "var(--gold)",
+            color: "var(--primary-accent)",
             textTransform: "uppercase",
             fontFamily: "var(--sans)",
             marginBottom: 6,
@@ -199,7 +201,7 @@ export function ProductCard({ product, delay = 0, visible = true }) {
             fontFamily: "var(--serif)",
             fontSize: 21,
             fontWeight: 400,
-            color: "var(--espresso)",
+            color: "var(--text-heading)",
             marginBottom: 8,
             letterSpacing: 0.5,
           }}
@@ -218,7 +220,7 @@ export function ProductCard({ product, delay = 0, visible = true }) {
           <span
             style={{
               fontSize: 11,
-              color: "var(--subtle)",
+              color: "var(--text-body)",
               fontFamily: "var(--sans)",
             }}
           >
@@ -237,7 +239,7 @@ export function ProductCard({ product, delay = 0, visible = true }) {
               fontFamily: "var(--serif)",
               fontSize: 24,
               fontWeight: 400,
-              color: "var(--gold)",
+              color: "var(--secondary-accent)",
             }}
           >
             {product.currency}
@@ -262,7 +264,7 @@ export function Footer() {
   return (
     <footer
       style={{
-        background: "var(--dark)",
+        background: "var(--text-heading)",
         padding: "5.5rem 2.5rem 2.5rem",
         color: "var(--muted)",
       }}
@@ -284,7 +286,7 @@ export function Footer() {
                   fontSize: 26,
                   fontWeight: 300,
                   letterSpacing: 7,
-                  color: "var(--gold-light)",
+                  color: "var(--primary-accent)",
                   textTransform: "uppercase",
                 }}
               >
@@ -294,7 +296,7 @@ export function Footer() {
                 style={{
                   fontSize: 8,
                   letterSpacing: 4,
-                  color: "var(--gold)",
+                  color: "var(--primary-accent)",
                   textTransform: "uppercase",
                   marginTop: 4,
                   fontFamily: "var(--sans)",
@@ -324,7 +326,7 @@ export function Footer() {
                     width: 38,
                     height: 38,
                     borderRadius: "50%",
-                    border: "1px solid rgba(201,168,76,0.25)",
+                    border: "1px solid rgba(243, 229, 171, 0.25)",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -332,11 +334,13 @@ export function Footer() {
                     transition: "all 0.3s",
                   }}
                   onMouseEnter={(e) => {
-                    e.currentTarget.style.borderColor = "var(--gold)";
-                    e.currentTarget.style.background = "rgba(201,168,76,0.08)";
+                    e.currentTarget.style.borderColor = "var(--primary-accent)";
+                    e.currentTarget.style.background =
+                      "rgba(243, 229, 171, 0.08)";
                   }}
                   onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = "rgba(201,168,76,0.25)";
+                    e.currentTarget.style.borderColor =
+                      "rgba(243, 229, 171, 0.25)";
                     e.currentTarget.style.background = "transparent";
                   }}
                 >
@@ -362,7 +366,7 @@ export function Footer() {
                 fontSize: 10,
                 letterSpacing: 4,
                 textTransform: "uppercase",
-                color: "var(--gold)",
+                color: "var(--primary-accent)",
                 marginBottom: "1.5rem",
                 fontFamily: "var(--sans)",
                 fontWeight: 500,
@@ -411,7 +415,7 @@ export function Footer() {
                   fontSize: 10,
                   letterSpacing: 4,
                   textTransform: "uppercase",
-                  color: "var(--gold)",
+                  color: "var(--primary-accent)",
                   marginBottom: "1.5rem",
                   fontFamily: "var(--sans)",
                   fontWeight: 500,
@@ -435,7 +439,7 @@ export function Footer() {
                 fontSize: 10,
                 letterSpacing: 4,
                 textTransform: "uppercase",
-                color: "var(--gold)",
+                color: "var(--primary-accent)",
                 marginBottom: "1.5rem",
                 fontFamily: "var(--sans)",
                 fontWeight: 500,
@@ -460,7 +464,7 @@ export function Footer() {
                 placeholder="Your email address"
                 style={{
                   background: "rgba(255,255,255,0.04)",
-                  border: "1px solid rgba(201,168,76,0.2)",
+                  border: "1px solid rgba(243, 229, 171, 0.2)",
                   padding: "12px 14px",
                   color: "#FFF",
                   fontFamily: "var(--sans)",
@@ -469,9 +473,11 @@ export function Footer() {
                   outline: "none",
                   width: "100%",
                 }}
-                onFocus={(e) => (e.target.style.borderColor = "var(--gold)")}
+                onFocus={(e) =>
+                  (e.target.style.borderColor = "var(--primary-accent)")
+                }
                 onBlur={(e) =>
-                  (e.target.style.borderColor = "rgba(201,168,76,0.2)")
+                  (e.target.style.borderColor = "rgba(243, 229, 171, 0.2)")
                 }
               />
               <button
@@ -486,7 +492,7 @@ export function Footer() {
 
         <div
           style={{
-            borderTop: "1px solid rgba(201,168,76,0.1)",
+            borderTop: "1px solid rgba(243, 229, 171, 0.1)",
             paddingTop: "2rem",
             display: "flex",
             justifyContent: "space-between",

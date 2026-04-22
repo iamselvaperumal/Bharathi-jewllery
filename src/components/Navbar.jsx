@@ -28,8 +28,10 @@ export default function Navbar() {
       <nav
         className="navbar"
         style={{
-          background: scrolled ? "rgba(253,250,244,0.97)" : "transparent",
-          borderBottom: scrolled ? "1px solid rgba(201,168,76,0.15)" : "none",
+          background: scrolled ? "rgba(255,255,255,0.98)" : "transparent",
+          borderBottom: scrolled
+            ? "1px solid rgba(243, 229, 171, 0.2)"
+            : "none",
           padding: scrolled ? "0.85rem 0" : "1.6rem 0",
         }}
       >
@@ -59,7 +61,7 @@ export default function Navbar() {
                 fontSize: 24,
                 fontWeight: 300,
                 letterSpacing: 7,
-                color: isDark ? "#FFF" : "var(--espresso)",
+                color: isDark ? "#FFF" : "var(--text-heading)",
                 textTransform: "uppercase",
                 transition: "color 0.4s",
               }}
@@ -70,7 +72,7 @@ export default function Navbar() {
               style={{
                 fontSize: 8,
                 letterSpacing: 5,
-                color: "var(--gold)",
+                color: "var(--primary-accent)",
                 textTransform: "uppercase",
                 marginTop: 3,
                 fontFamily: "var(--sans)",
@@ -89,7 +91,9 @@ export default function Navbar() {
               className={`nav-link${location.pathname === "/" ? " active" : ""}`}
               to="/"
               style={{
-                color: isDark ? "rgba(255,255,255,0.85)" : "var(--espresso)",
+                color: isDark
+                  ? "rgba(255,255,255,0.85)"
+                  : "var(--text-heading)",
                 fontFamily: "var(--sans)",
               }}
             >
@@ -105,7 +109,9 @@ export default function Navbar() {
               <span
                 className="nav-link"
                 style={{
-                  color: isDark ? "rgba(255,255,255,0.85)" : "var(--espresso)",
+                  color: isDark
+                    ? "rgba(255,255,255,0.85)"
+                    : "var(--text-heading)",
                   fontFamily: "var(--sans)",
                   cursor: "pointer",
                   display: "flex",
@@ -129,8 +135,8 @@ export default function Navbar() {
                   top: "100%",
                   left: "50%",
                   transform: "translateX(-50%)",
-                  background: "rgba(253,250,244,0.98)",
-                  border: "1px solid rgba(201,168,76,0.2)",
+                  background: "rgba(255,255,255,0.99)",
+                  border: "1px solid rgba(243, 229, 171, 0.25)",
                   backdropFilter: "blur(20px)",
                   padding: "1.5rem",
                   opacity: collOpen ? 1 : 0,
@@ -140,7 +146,7 @@ export default function Navbar() {
                     : "translateX(-50%) translateY(-8px)",
                   transition: "all 0.3s var(--ease-luxury)",
                   minWidth: 480,
-                  boxShadow: "0 20px 60px rgba(26,18,8,0.12)",
+                  boxShadow: "0 20px 60px rgba(28, 28, 28, 0.1)",
                   display: "grid",
                   gridTemplateColumns: "1fr 1fr",
                   gap: 4,
@@ -163,7 +169,7 @@ export default function Navbar() {
                       }}
                       onMouseEnter={(e) =>
                         (e.currentTarget.style.background =
-                          "rgba(201,168,76,0.06)")
+                          "rgba(243, 229, 171, 0.08)")
                       }
                       onMouseLeave={(e) =>
                         (e.currentTarget.style.background = "transparent")
@@ -177,7 +183,7 @@ export default function Navbar() {
                           height: 44,
                           objectFit: "cover",
                           borderRadius: 2,
-                          border: "1px solid rgba(201,168,76,0.2)",
+                          border: "1px solid rgba(243, 229, 171, 0.2)",
                         }}
                       />
                       <div>
@@ -186,7 +192,7 @@ export default function Navbar() {
                             fontFamily: "var(--serif)",
                             fontSize: 17,
                             fontWeight: 400,
-                            color: "var(--espresso)",
+                            color: "var(--text-heading)",
                           }}
                         >
                           {col.title}
@@ -194,7 +200,7 @@ export default function Navbar() {
                         <div
                           style={{
                             fontSize: 10,
-                            color: "var(--gold)",
+                            color: "var(--primary-accent)",
                             letterSpacing: 1.5,
                           }}
                         >
@@ -217,7 +223,9 @@ export default function Navbar() {
                 className={`nav-link${location.pathname === path ? " active" : ""}`}
                 to={path}
                 style={{
-                  color: isDark ? "rgba(255,255,255,0.85)" : "var(--espresso)",
+                  color: isDark
+                    ? "rgba(255,255,255,0.85)"
+                    : "var(--text-heading)",
                   fontFamily: "var(--sans)",
                   textDecoration: "none",
                 }}
@@ -259,7 +267,7 @@ export default function Navbar() {
                   background: "none",
                   border: "none",
                   cursor: "pointer",
-                  color: isDark ? "#FFF" : "var(--espresso)",
+                  color: isDark ? "#FFF" : "var(--text-heading)",
                   padding: 4,
                   transition: "color 0.3s",
                 }}
@@ -272,7 +280,7 @@ export default function Navbar() {
                 background: "none",
                 border: "none",
                 cursor: "pointer",
-                color: isDark ? "#FFF" : "var(--espresso)",
+                color: isDark ? "#FFF" : "var(--text-heading)",
                 position: "relative",
                 padding: 4,
               }}
@@ -296,10 +304,10 @@ export default function Navbar() {
                   right: -1,
                   width: 16,
                   height: 16,
-                  background: "var(--gold)",
+                  background: "var(--primary-accent)",
                   borderRadius: "50%",
                   fontSize: 9,
-                  color: "#FFF",
+                  color: "var(--text-heading)",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
@@ -318,7 +326,7 @@ export default function Navbar() {
                 background: "none",
                 border: "none",
                 cursor: "pointer",
-                color: isDark ? "#FFF" : "var(--espresso)",
+                color: isDark ? "#FFF" : "var(--text-heading)",
                 padding: 4,
               }}
             >
@@ -351,8 +359,8 @@ export default function Navbar() {
         {menuOpen && (
           <div
             style={{
-              background: "rgba(253,250,244,0.99)",
-              borderTop: "1px solid rgba(201,168,76,0.15)",
+              background: "rgba(255,255,255,0.99)",
+              borderTop: "1px solid rgba(243, 229, 171, 0.2)",
               padding: "1.5rem 2.5rem",
               display: "flex",
               flexDirection: "column",
@@ -374,7 +382,7 @@ export default function Navbar() {
                   fontSize: 11,
                   letterSpacing: 3,
                   textTransform: "uppercase",
-                  color: "var(--espresso)",
+                  color: "var(--text-heading)",
                   textDecoration: "none",
                 }}
                 onClick={() => setMenuOpen(false)}
