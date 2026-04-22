@@ -317,100 +317,6 @@ function ProductSection({ collId }) {
   );
 }
 
-// GIF atmosphere row between products
-function AtmosphereRow({ col }) {
-  const [ref, vis] = useReveal();
-  return (
-    <div
-      ref={ref}
-      style={{
-        background: "var(--espresso)",
-        padding: "3.5rem 2.5rem",
-        display: "flex",
-        gap: 20,
-        alignItems: "center",
-        justifyContent: "center",
-        flexWrap: "wrap",
-        opacity: vis ? 1 : 0,
-        transform: vis ? "none" : "translateY(24px)",
-        transition: "all 0.8s var(--ease-luxury)",
-      }}
-    >
-      {[
-        { media: col.gif, type: "gif", style: { width: 160, height: 200 } },
-        { media: col.hero, type: "img", style: { width: 260, height: 200 } },
-        {
-          media: "https://media.giphy.com/media/xUPGcguWZHRC2HyBRS/giphy.gif",
-          type: "gif",
-          style: { width: 160, height: 200 },
-        },
-      ].map((item, i) => (
-        <div
-          key={i}
-          style={{
-            ...item.style,
-            overflow: "hidden",
-            border: "1px solid rgba(201,168,76,0.2)",
-            position: "relative",
-          }}
-        >
-          <img
-            src={item.media}
-            alt=""
-            style={{ width: "100%", height: "100%", objectFit: "cover" }}
-          />
-          {item.type === "gif" && (
-            <div
-              style={{
-                position: "absolute",
-                bottom: 8,
-                right: 8,
-                background: "var(--gold)",
-                fontSize: 8,
-                color: "#FFF",
-                letterSpacing: 1.5,
-                fontFamily: "var(--sans)",
-                fontWeight: 700,
-                padding: "2px 6px",
-              }}
-            >
-              GIF
-            </div>
-          )}
-        </div>
-      ))}
-      <div style={{ maxWidth: 280, textAlign: "center" }}>
-        <div
-          style={{
-            fontFamily: "var(--serif)",
-            fontSize: 28,
-            fontWeight: 300,
-            color: "#FFF",
-            fontStyle: "italic",
-            letterSpacing: 1,
-            lineHeight: 1.3,
-          }}
-        >
-          "Every piece a<br />
-          work of art"
-        </div>
-        <div
-          style={{
-            marginTop: 12,
-            fontSize: 10,
-            letterSpacing: 3,
-            color: "var(--gold)",
-            fontFamily: "var(--sans)",
-            textTransform: "uppercase",
-          }}
-        >
-          — Le Monde
-        </div>
-      </div>
-    </div>
-  );
-}
-
 export default function CollectionPage() {
   const { id } = useParams();
   const col = COLLECTIONS.find((c) => c.id === id) || COLLECTIONS[0];
@@ -433,7 +339,6 @@ export default function CollectionPage() {
         dark={false}
       />
       <ProductSection collId={col.id} />
-      <AtmosphereRow col={col} />
 
       {/* CROSS-SELL */}
       <section style={{ padding: "5rem 2.5rem" }}>
