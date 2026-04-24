@@ -1,9 +1,5 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-const couplesImage = "/media/couples.png";
-const giftImage = "/media/gift.jpeg";
-const heroVideo = "/media/hero-video.mp4";
-const soloImage = "/media/solo-image.png";
 import {
   GoldDivider,
   Marquee,
@@ -12,6 +8,10 @@ import {
   useReveal,
 } from "../components/shared";
 import { COLLECTIONS, PRODUCTS, TESTIMONIALS } from "../data";
+const couplesImage = "/media/couples.png";
+const giftImage = "/media/gift.jpeg";
+const heroVideo = "/media/hero-video.mp4";
+const soloImage = "/media/solo-image.png";
 
 // ── PARTICLE RING (decorative SVG animation) ──
 function ParticleRing() {
@@ -636,7 +636,7 @@ function GifFeatureSection() {
                 <p
                   style={{
                     fontSize: 13,
-                    color: "rgba(107,91,62,0.85)",
+                    color: "rgba(255, 255, 255, 0.85)",
                     lineHeight: 1.9,
                     fontFamily: "var(--sans)",
                     fontWeight: 300,

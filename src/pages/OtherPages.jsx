@@ -1,7 +1,7 @@
 // ═══════════════════════════════════════════════
 //  BestSellersPage
 // ═══════════════════════════════════════════════
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef, useCallback } from "react";
 import { Link, useParams } from "react-router-dom";
 const stoneGradingImage = "/media/stone.png";
 const chainImage = "/media/chain.png";
@@ -199,6 +199,116 @@ export function BestSellersPage() {
 }
 
 // ═══════════════════════════════════════════════
+//  ProductImageZoom
+// ═══════════════════════════════════════════════
+function ProductImageZoom({ mainImage, highResImage }) {
+  const containerRef = useRef(null);
+  const [lensPos, setLensPos] = useState({ x: 0, y: 0 });
+  const [isHovered, setIsHovered] = useState(false);
+  const [bgPos, setBgPos] = useState({ x: 0, y: 0 });
+
+  const LENS_SIZE = 120; // px
+  const ZOOM_FACTOR = 3;
+
+  const handleMouseMove = useCallback((e) => {
+    const rect = containerRef.current.getBoundingClientRect();
+    const containerW = rect.width;
+    const containerH = rect.height;
+
+    // Clamp lens centre so it stays within the image
+    let x = e.clientX - rect.left - LENS_SIZE / 2;
+    let y = e.clientY - rect.top - LENS_SIZE / 2;
+    x = Math.max(0, Math.min(x, containerW - LENS_SIZE));
+    y = Math.max(0, Math.min(y, containerH - LENS_SIZE));
+
+    setLensPos({ x, y });
+
+    // Background-position for the zoom window
+    // The zoom panel shows a ZOOM_FACTOR-enlarged copy of the image.
+    // We need to shift that enlarged image so the area under the lens is centred.
+    const pxPct = (x / (containerW - LENS_SIZE)) * 100;
+    const pyPct = (y / (containerH - LENS_SIZE)) * 100;
+    setBgPos({ x: pxPct, y: pyPct });
+  }, []);
+
+  const handleMouseEnter = () => setIsHovered(true);
+  const handleMouseLeave = () => setIsHovered(false);
+
+  return (
+    <div style={{ display: "flex", gap: 0, alignItems: "flex-start" }}>
+      {/* Main image container */}
+      <div
+        ref={containerRef}
+        onMouseMove={handleMouseMove}
+        onMouseEnter={handleMouseEnter}
+        onMouseLeave={handleMouseLeave}
+        style={{
+          position: "relative",
+          flex: 1,
+          aspectRatio: "4/5",
+          overflow: "hidden",
+          background: "#F5EFE0",
+          cursor: isHovered ? "crosshair" : "default",
+        }}
+      >
+        <img
+          src={mainImage}
+          alt="product"
+          style={{
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            display: "block",
+            transition: "opacity 0.4s",
+          }}
+          draggable={false}
+        />
+
+        {/* Lens overlay */}
+        {isHovered && (
+          <div
+            style={{
+              position: "absolute",
+              top: lensPos.y,
+              left: lensPos.x,
+              width: LENS_SIZE,
+              height: LENS_SIZE,
+              border: "2px solid rgba(201,168,76,0.9)",
+              background: "rgba(201,168,76,0.08)",
+              backdropFilter: "blur(1px)",
+              pointerEvents: "none",
+              boxShadow: "0 0 0 1px rgba(201,168,76,0.25), inset 0 0 0 1px rgba(255,255,255,0.2)",
+              transition: "top 0.04s linear, left 0.04s linear",
+            }}
+          />
+        )}
+      </div>
+
+      {/* Zoom window panel */}
+      <div
+        style={{
+          position: "absolute",
+          left: "calc(100% + 16px)",
+          top: 0,
+          width: 380,
+          aspectRatio: "4/5",
+          overflow: "hidden",
+          border: "1px solid rgba(201,168,76,0.35)",
+          background: `url(${highResImage}) no-repeat`,
+          backgroundSize: `${ZOOM_FACTOR * 100}%`,
+          backgroundPosition: `${bgPos.x}% ${bgPos.y}%`,
+          opacity: isHovered ? 1 : 0,
+          pointerEvents: "none",
+          transition: "opacity 0.18s ease",
+          boxShadow: "0 8px 40px rgba(0,0,0,0.12)",
+          zIndex: 50,
+        }}
+      />
+    </div>
+  );
+}
+
+// ═══════════════════════════════════════════════
 //  ProductDetailPage
 // ═══════════════════════════════════════════════
 export function ProductDetailPage() {
@@ -299,24 +409,11 @@ export function ProductDetailPage() {
           >
             {/* IMAGE GALLERY */}
             <div>
-              <div
-                style={{
-                  position: "relative",
-                  aspectRatio: "4/5",
-                  overflow: "hidden",
-                  marginBottom: 12,
-                  background: "#F5EFE0",
-                }}
-              >
-                <img
-                  src={images[activeImg]}
-                  alt={product.name}
-                  style={{
-                    width: "100%",
-                    height: "100%",
-                    objectFit: "cover",
-                    transition: "all 0.5s var(--ease-luxury)",
-                  }}
+              {/* Badge overlay sits above the zoom container */}
+              <div style={{ position: "relative", marginBottom: 12 }}>
+                <ProductImageZoom
+                  mainImage={images[activeImg]}
+                  highResImage={images[activeImg]}
                 />
                 {product.badge && (
                   <div
@@ -332,12 +429,13 @@ export function ProductDetailPage() {
                       fontFamily: "var(--sans)",
                       fontWeight: 500,
                       padding: "5px 14px",
+                      zIndex: 10,
+                      pointerEvents: "none",
                     }}
                   >
                     {product.badge}
                   </div>
                 )}
-
               </div>
               <div style={{ display: "flex", gap: 8 }}>
                 {images.map((img, i) => (
